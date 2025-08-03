@@ -1,0 +1,114 @@
+/* Die @import-Zeile für die Schriftart wurde entfernt, um die Seite schneller zu machen */
+
+/* Farbpalette & Basis-Variablen */
+:root {
+  --background-color: #e0e5ec;
+  --text-color: #34495e; /* NEU: Dunklere, kontrastreichere Farbe */
+  --accent-color: #007BFF;
+  --shadow-light: #ffffff;
+  --shadow-dark: #a3b1c6;
+}
+
+/* Globales Design */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* Hauptcontainer der App */
+.app-container {
+  text-align: center;
+  padding: 2rem;
+  max-width: 700px;
+  width: 90%;
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--text-color);
+  margin-bottom: 0.5rem;
+}
+
+.app-container > p {
+  font-size: 1.2rem;
+  margin-top: 0;
+  color: var(--accent-color);
+}
+
+/* Das neue "Soft UI" Design für die Boxen */
+.quote-box, .announcement-box {
+  margin-top: 3rem;
+  padding: 2.5rem;
+  border-radius: 30px;
+  background: var(--background-color);
+  box-shadow: 12px 12px 24px var(--shadow-dark), 
+              -12px -12px 24px var(--shadow-light);
+  transition: all 0.3s ease-in-out;
+}
+
+.quote-text {
+  font-size: 1.4rem;
+  line-height: 1.7;
+  min-height: 100px;
+  font-style: italic;
+  color: #333;
+}
+
+.quote-text p {
+  text-align: right;
+  font-weight: 600;
+  font-style: normal;
+  margin-top: 1.5rem;
+  color: var(--text-color);
+}
+
+/* Das neue Design für den Knopf */
+.quote-button {
+  margin-top: 2rem;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 50px;
+  background: var(--background-color);
+  color: var(--accent-color);
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 6px 6px 12px var(--shadow-dark), 
+              -6px -6px 12px var(--shadow-light);
+  transition: all 0.2s ease-in-out;
+}
+
+.quote-button:hover {
+  color: #0056b3;
+  box-shadow: 4px 4px 8px var(--shadow-dark), 
+              -4px -4px 8px var(--shadow-light);
+}
+
+.quote-button:active {
+  box-shadow: inset 6px 6px 12px var(--shadow-dark), 
+              inset -6px -6px 12px var(--shadow-light);
+}
+
+/* Ankündigungs-Box */
+.announcement-box {
+  border: none;
+}
+
+.announcement-box h2 {
+  font-size: 1.3rem;
+  color: var(--text-color);
+  font-weight: 600;
+}
+
+.announcement-box p {
+  font-size: 1rem;
+}
